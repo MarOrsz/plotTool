@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<temperature_data>
+  <reading timestamp="2026-04-08T08:00:00Z" value="20.4" sensor="A1" />
+  <reading timestamp="2026-04-08T09:00:00Z" value="21.1" sensor="A1" />
+  <reading timestamp="2026-04-08T10:00:00Z" value="22.0" sensor="A1" />
+  <reading timestamp="2026-04-08T11:00:00Z" value="22.8" sensor="A1" />
+  <reading timestamp="2026-04-08T12:00:00Z" value="23.3" sensor="A1" />
+  <reading timestamp="2026-04-08T13:00:00Z" value="23.0" sensor="A1" />
+</temperature_data>
